@@ -1,0 +1,7 @@
+numpy==2.5.5
+scipy==1.17.1
+opencv-python-headless==5.1.0.95
+tifffile==2026.12.12
+matplotlib==3.11.0
+pillow==12.2.0
+PyMuPDF==1.28.2

@@ -1,0 +1,16 @@
+# Python / 本地环境
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 编辑器 / 工具残留
+.github/modernize/
+
+# 示例命令的临时输出（可由脚本重新生成）
+results/raw_check/
+results/image_check/
+
+# 论文插图衍生的图像不随仓库分发（版权原因），仅保留数值结果
+results/fig3/*.png
+results/fig5/**/*.png
