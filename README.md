@@ -208,4 +208,4 @@ python -B pla.py results/raw_check/sim.tif --out results/image_check
 
 - Wang et al., *Laser & Photonics Reviews*, DOI: [10.1002/lpor.202501001](https://doi.org/10.1002/lpor.202501001)。§2.3、§2.4，图 3、图 5。
 - 论文的数据可用性声明要求向通讯作者申请数据；本仓库不包含论文 PDF 或其原始数据。
-- 本项目未附带开源许可证（默认保留所有权利）。如需复用，请先联系仓库所有者。
+- 本项目采用 [MIT License](LICENSE) 开源。论文原文、其插图及原始数据的版权归原作者及出版方所有，不在本许可证范围内。
